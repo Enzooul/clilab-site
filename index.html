@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLILAB Ruy Barbosa | Consultas, exames e dentista</title>
+<meta name="description" content="CLILAB, no Centro de Ruy Barbosa (BA): especialistas em dias marcados, laboratório de análises clínicas, ultrassom, exames do coração e odontologia.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#191d4d">
+<link rel="icon" href="assets/a0.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"CLILAB - Centro Odonto-Médico e Laboratório Clínico","telephone":"+5575999056759","email":"recepcaoclilab@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Praça Adalberto Ribeiro Sampaio, 254, Centro","addressLocality":"Ruy Barbosa","addressRegion":"BA","postalCode":"46800-000","addressCountry":"BR"},"sameAs":["https://www.instagram.com/clilabodontomed/"]}</script>
+<style>img{height:auto}small{font-size:max(.86em,12px)}
+/* Cores tiradas da fachada: letreiro, parede, vidro aceso e o azul e o verde do logo */
+:root{--tinta:#191d4d;--azul:#1560ad;--vidro:#d3e88f;--vidro2:#e9f3c6;--folha:#2a6a1c;--parede:#eff1ef;--linha:#cfd4d8;--texto:#22263f;--apoio:#4d5368;--branco:#fff;--wa:#25d366;
+--titulo:'Bricolage Grotesque','Hanken Grotesk',system-ui,sans-serif;--corpo:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;font-family:var(--corpo);color:var(--texto);background:var(--branco);font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:var(--titulo);color:var(--tinta);margin:0;font-weight:700;letter-spacing:-.025em;line-height:1.05}
+h1{font-size:clamp(2.35rem,6.2vw,4.5rem);letter-spacing:-.035em;line-height:.98}
+h2{font-size:clamp(1.9rem,4.4vw,3.1rem)}
+h3{font-size:1.25rem;letter-spacing:-.015em;line-height:1.2}
+p{margin:0}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--azul)}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+@media(min-width:900px){.w{padding:0 36px}}
+.bloco{padding:68px 0;scroll-margin-top:70px}
+@media(min-width:900px){.bloco{padding:104px 0}}
+.intro{color:var(--apoio);max-width:56ch;margin-top:16px;font-size:1.08rem}
+:focus-visible{outline:3px solid #f0a020;outline-offset:3px}
+.pular{position:absolute;left:-999px;top:0;background:#fff;padding:12px 16px;z-index:100;min-height:44px}
+.pular:focus{left:8px;top:8px}
+
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 22px;border-radius:10px;font:700 1rem/1.2 var(--corpo);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.bt svg{width:21px;height:21px;flex:none}
+.bt-wa{background:var(--wa);color:#04210f}
+.bt-wa:hover{background:#1fc25c}
+.bt-tinta{background:var(--tinta);color:#fff}
+.bt-tinta:hover{background:#0f1238}
+.bt-linha{background:transparent;color:var(--tinta);border-color:var(--tinta)}
+.bt-linha:hover{background:var(--tinta);color:#fff}
+.bt-claro{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.bt-claro:hover{background:#fff;color:var(--tinta)}
+
+/* topo: a marca escrita como no letreiro da fachada */
+.topo{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--linha)}
+.topo .w{display:flex;align-items:center;gap:16px;min-height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tinta);min-height:48px}
+.marca img{width:40px;height:40px;border-radius:50%}
+.marca b{font:800 1.42rem/1 var(--titulo);letter-spacing:.13em}
+.menu{display:none;margin-left:auto}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 13px;text-decoration:none;color:var(--tinta);font-weight:600;font-size:.98rem;white-space:nowrap;border-bottom:2px solid transparent}
+.menu a:hover{border-bottom-color:var(--tinta)}
+.topo .bt{min-height:46px;padding:8px 18px;display:none}
+.abre{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 14px;border:2px solid var(--tinta);background:#fff;border-radius:10px;cursor:pointer;color:var(--tinta);font:700 .98rem var(--corpo)}
+.gaveta{display:none;border-top:1px solid var(--linha);background:#fff;padding:4px 20px 14px}
+.gaveta.aberta{display:block}
+.gaveta a{display:flex;align-items:center;min-height:50px;text-decoration:none;color:var(--tinta);font:700 1.2rem var(--titulo);border-bottom:1px solid var(--linha)}
+@media(min-width:1000px){.menu{display:flex}.abre,.gaveta,.gaveta.aberta{display:none}.topo .bt{display:inline-flex}}
+
+/* abertura: a fachada real */
+.abertura{background:var(--parede)}
+.abertura .w{display:grid;padding-top:0;padding-bottom:44px}
+.abertura figure{margin:0 -20px}
+.abertura figure img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 46%}
+.abertura figcaption{font-size:.88rem;color:var(--apoio);padding:8px 20px 0}
+.abertura .fala{padding-top:26px}
+.abertura .sub{font-size:1.14rem;color:var(--apoio);margin-top:18px;max-width:44ch}
+.abertura .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.fatos{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;column-gap:26px;margin:34px 0 0;padding:18px 0 0;border-top:2px solid var(--tinta)}
+.fatos div{margin:0}
+.fatos dt{font:700 1.5rem/1.1 var(--titulo);color:var(--tinta);letter-spacing:-.02em}
+.fatos dd{margin:3px 0 0;font-size:.92rem;color:var(--apoio);line-height:1.3}
+@media(min-width:900px){
+ .abertura .w{grid-template-columns:1.08fr .92fr;column-gap:64px;align-items:end;padding-top:56px;padding-bottom:72px}
+ .abertura figure{margin:0;grid-column:2;grid-row:1;position:relative}
+ .abertura figure:before{content:"";position:absolute;left:-18px;bottom:26px;width:60%;height:58%;background:var(--vidro);z-index:0}
+ .abertura figure img{aspect-ratio:4/5;position:relative;z-index:1;object-position:50% 40%}
+ .abertura figcaption{padding:10px 0 0;position:relative;z-index:1}
+ .abertura .fala{grid-column:1;grid-row:1;padding:0 0 30px}
+ .fatos{column-gap:44px}
+ .fatos dt{font-size:1.9rem}
+}
+
+/* quadro de atendimento */
+.quadro-topo{display:grid;gap:24px}
+@media(min-width:900px){.quadro-topo{grid-template-columns:1fr 1fr;align-items:end;gap:64px}}
+.busca label{display:block;font-weight:700;color:var(--tinta);margin-bottom:8px}
+.busca .campo{position:relative}
+.busca input{width:100%;min-height:60px;border:2px solid var(--tinta);border-radius:10px;padding:14px 16px 14px 52px;font:500 1.08rem var(--corpo);color:var(--tinta);background:#fff}
+.busca input::placeholder{color:#5d6377}
+.busca input:focus{outline:none;box-shadow:0 0 0 4px var(--vidro)}
+.busca svg{position:absolute;left:16px;top:18px;width:24px;height:24px;color:var(--tinta)}
+.tente{display:flex;flex-wrap:wrap;align-items:center;gap:2px 4px;margin-top:8px;color:var(--apoio);font-size:.98rem}
+.tente button{min-height:44px;padding:0 9px;background:none;border:0;font:600 .98rem var(--corpo);color:var(--azul);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.aviso{margin-top:22px;min-height:1.6em;font-weight:600;color:var(--tinta)}
+.aviso a{color:var(--azul)}
+.aviso button{min-height:44px;margin-left:6px;padding:0 10px;background:none;border:0;font:600 1rem var(--corpo);color:var(--azul);text-decoration:underline;cursor:pointer}
+.quadro{border-top:2px solid var(--tinta);margin-top:10px}
+.linha[hidden],.grupo[hidden]{display:none}
+.medico{display:grid;gap:20px;padding:34px 0;border-bottom:1px solid var(--linha)}
+.retrato{width:132px;height:132px;border-radius:8px;object-fit:cover;background:var(--parede)}
+.esp{font:700 1rem/1.2 var(--corpo);color:var(--azul);display:block}
+.quem{font:700 clamp(1.6rem,3.4vw,2.3rem)/1.08 var(--titulo);color:var(--tinta);letter-spacing:-.025em;margin-top:4px;display:block}
+.reg{color:var(--apoio);font-size:.98rem;margin-top:8px}
+.bio{font:500 1.16rem/1.45 var(--corpo);color:var(--texto);margin-top:14px;max-width:58ch}
+.mtxt ul{margin:14px 0 0;padding:0;list-style:none;columns:2;column-gap:28px;max-width:560px}
+.mtxt li{padding:5px 0 5px 16px;position:relative;break-inside:avoid;line-height:1.35}
+.mtxt li:before{content:"";position:absolute;left:0;top:.82em;width:7px;height:7px;background:var(--vidro);border:1.5px solid var(--tinta)}
+.bio2{margin-top:10px;max-width:58ch}
+.mtxt h4+ul{margin-top:6px}
+.mtxt h4{font:700 1rem var(--corpo);color:var(--tinta);margin:20px 0 0}
+.mtxt .forma{columns:1;max-width:62ch;margin-top:6px}
+.pe-m{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:22px}
+.quando{font-weight:700;font-size:.95rem;color:var(--tinta);background:var(--vidro2);padding:4px 11px;border-radius:5px;line-height:1.4}
+.mtxt{min-width:0}
+.mtxt ul{column-gap:18px}@media(max-width:420px){.pe-m .bt{width:100%}}
+@media(min-width:760px){
+ .medico{grid-template-columns:220px minmax(0,1fr);gap:44px;padding:44px 0}
+ .retrato{width:220px;height:220px}
+}
+.grupo{padding:38px 0 0}
+.gt{font:700 1.3rem/1.2 var(--titulo);color:var(--tinta);letter-spacing:-.015em}
+.trio{display:grid;gap:8px;margin-top:10px}
+.apoio{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--linha)}
+.apoio img{width:84px;height:84px;border-radius:50%;object-fit:cover}
+.apoio .quem{font-size:1.35rem;margin-top:2px}
+.apoio .reg{margin-top:4px}
+.apoio .oq{margin-top:6px;color:var(--texto)}
+.apoio .txt{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--azul);text-underline-offset:3px}
+@media(min-width:900px){.trio{grid-template-columns:repeat(3,1fr);gap:36px}.apoio{border-bottom:0;align-items:start}}
+.grupo .atalho{display:grid!important;grid-template-columns:minmax(0,1fr) 24px;gap:2px 14px;align-items:center;padding:16px 0;min-height:64px;border-bottom:1px solid var(--linha);text-decoration:none}
+.atalho .esp{font:700 1.25rem/1.15 var(--titulo);color:var(--tinta);letter-spacing:-.02em;grid-column:1}
+.atalho .quem{font:400 1rem/1.3 var(--corpo);color:var(--apoio);letter-spacing:0;margin:0;grid-column:1}
+.atalho .esp{grid-row:1}.atalho .quem{grid-row:2}.atalho .vai{grid-column:2;grid-row:1/3;width:12px;height:12px;border-right:2.5px solid var(--tinta);border-top:2.5px solid var(--tinta);transform:rotate(45deg)}
+.atalho:hover .esp{text-decoration:underline;text-underline-offset:4px}
+@media(min-width:760px){.atalho{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 24px}.atalho .quem{grid-column:2;grid-row:1}.atalho .vai{grid-column:3;grid-row:1}}
+.intro a{color:var(--azul);font-weight:600}
+.recado{margin-top:34px;padding:18px 20px;background:var(--vidro2);border-radius:8px;color:var(--tinta);max-width:70ch}
+.recado a{color:var(--tinta);font-weight:700}
+
+/* conheça a clínica */
+.clinica .w{display:grid;gap:34px}
+.clinica .lead{font:600 clamp(1.45rem,3.1vw,2.15rem)/1.25 var(--titulo);color:var(--tinta);letter-spacing:-.02em;margin-top:18px;max-width:24ch}
+.clinica .lema{margin-top:20px;color:var(--apoio);font-size:1.08rem}
+.clinica .lema b{color:var(--tinta)}
+.casa{margin:0}
+.casa img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
+.frentes{display:grid;gap:0;border-top:2px solid var(--tinta)}
+.frentes>div{padding:20px 0;border-bottom:1px solid var(--linha)}
+.frentes h3{font-size:1.35rem}
+.frentes p{color:var(--apoio);margin-top:8px}
+.frentes a{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;font-weight:700;color:var(--azul);text-underline-offset:3px}
+@media(min-width:900px){
+ .clinica .w{row-gap:52px}.clinica .historia{display:grid;grid-template-columns:.7fr 1.3fr;column-gap:64px;align-items:start}.clinica .lead{margin-top:0;max-width:30ch;grid-column:2}.clinica .lema{grid-column:2}
+ .frentes{grid-column:1/-1;grid-template-columns:repeat(3,1fr);column-gap:44px}
+ .frentes>div{border-bottom:0;padding:24px 0 0}
+}
+
+/* laboratório: fundo cor do letreiro */
+.lab{background:var(--tinta);color:#dfe2f2}
+.lab h2,.lab h3{color:#fff}
+.lab .intro{color:#c3c8e4}
+.lab .w{display:grid;gap:40px}
+.lab .tres{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:0}
+.lab .tres li{padding:16px 0;border-top:1px solid rgba(255,255,255,.22);display:grid;gap:2px}
+.lab .tres b{color:var(--vidro);font:700 1.15rem var(--titulo);letter-spacing:-.01em}
+.lab .tres span{color:#c3c8e4}
+.lab .bt{margin-top:26px}
+.exames{list-style:none;padding:0;margin:14px 0 0;columns:2;column-gap:28px}
+.exames li{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.2);break-inside:avoid;color:#fff}
+.areas{color:#c3c8e4;margin-top:10px}
+.lab .rodape-lista{color:#c3c8e4;margin-top:18px;font-size:.98rem}
+@media(min-width:900px){.lab .w{grid-template-columns:1fr 1fr;gap:80px;align-items:start}}
+
+/* exames de imagem */
+.imagem .w{display:grid;gap:44px}
+.tomo{display:grid;gap:22px}
+.tomo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:60% 30%;border-radius:8px}
+.novo{display:inline-block;background:var(--vidro);color:var(--tinta);font-weight:700;font-size:.9rem;padding:3px 10px;border-radius:5px;margin-bottom:12px}
+.tomo p{color:var(--apoio);margin-top:12px;max-width:44ch}
+.tomo .bt{margin-top:20px}
+.listas{display:grid;gap:36px;align-content:start}
+.listas h3{font-size:1.5rem;padding-bottom:10px;border-bottom:2px solid var(--tinta)}
+.listas ul{list-style:none;margin:0;padding:0}
+.listas li{padding:10px 0;border-bottom:1px solid var(--linha)}
+.listas .expl b{display:block;font-weight:600;color:var(--tinta)}
+.listas .expl span{display:block;color:var(--apoio);font-size:.98rem;margin-top:2px}
+.listas .com{color:var(--apoio);font-size:.98rem;margin-top:12px}
+.tomo h3{font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.08}
+.tomo .fonte{font-size:.98rem}
+.tomo .fonte a{color:var(--azul);font-weight:600}
+@media(min-width:900px){.imagem .w{grid-template-columns:1fr;gap:64px}.tomo{grid-template-columns:400px minmax(0,1fr);gap:64px;align-items:center}.tomo p{font-size:1.12rem}.listas{grid-template-columns:1fr 1fr;gap:72px}}
+
+/* odontologia */
+.odonto{background:var(--parede)}
+.odonto .w{display:grid;gap:40px}
+.equipe{display:grid;grid-template-columns:1fr 1fr;gap:26px 18px;margin:0;padding:0;list-style:none}
+.equipe img{width:100%;max-width:190px;aspect-ratio:1;border-radius:50%;object-fit:cover}
+.equipe b{display:block;font:700 1.16rem/1.2 var(--titulo);color:var(--tinta);margin-top:12px;letter-spacing:-.01em}
+.equipe span{display:block;color:var(--apoio);font-size:.95rem;line-height:1.35;margin-top:3px}
+.trat{font:600 clamp(1.25rem,2.6vw,1.7rem)/1.35 var(--titulo);color:var(--tinta);letter-spacing:-.015em;max-width:30ch}
+.odonto .bt{margin-top:24px}
+@media(min-width:900px){.odonto .w{grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}.equipe{grid-template-columns:repeat(4,1fr)}}
+
+/* avaliações */
+.vozes .w{display:grid;gap:36px}
+.vozes blockquote{margin:0;padding:0 0 0 22px;border-left:6px solid var(--vidro)}
+.vozes blockquote p{font:600 clamp(1.4rem,3vw,2rem)/1.22 var(--titulo);color:var(--tinta);letter-spacing:-.02em}
+.vozes footer{margin-top:14px;color:var(--apoio);font-size:.98rem;background:none;padding:0}
+.vozes footer b{color:var(--tinta)}
+.estrelas{color:#a15c00;letter-spacing:2px;margin-right:6px}
+@media(min-width:900px){.vozes .w{grid-template-columns:.7fr 1fr 1fr;gap:56px;align-items:start}}
+
+/* onde fica */
+.onde{background:var(--parede)}
+.onde .w{display:grid;gap:36px}
+.onde .foto-rua{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 62%;border-radius:8px}
+.endereco{font:700 clamp(1.5rem,3.2vw,2.2rem)/1.15 var(--titulo);color:var(--tinta);letter-spacing:-.02em;font-style:normal;margin-top:18px}
+.contatos{margin:26px 0 0;border-top:2px solid var(--tinta)}
+.contatos div{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--linha)}
+.contatos dt{font-weight:700;color:var(--tinta)}
+.contatos dd{margin:0;color:var(--texto)}
+.contatos small{display:block;color:var(--apoio);font-size:.92rem}
+.onde .acoes{display:grid;gap:10px;margin-top:24px}
+@media(min-width:520px){.onde .acoes{grid-template-columns:1fr 1fr}}
+.mapa{position:relative;min-height:300px;border-radius:8px;overflow:hidden;background:#dfe3e0;margin-top:14px}
+.mapa p{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:var(--apoio)}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(min-width:900px){.onde .w{grid-template-columns:1fr 1fr;gap:72px;align-items:start}}
+
+.duvidas{max-width:820px}
+.duvidas details{border-bottom:1px solid var(--linha)}
+.duvidas details:first-of-type{border-top:2px solid var(--tinta);margin-top:28px}
+.duvidas summary{list-style:none;cursor:pointer;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;font:700 1.18rem/1.25 var(--titulo);color:var(--tinta);letter-spacing:-.01em;padding:10px 0}
+.duvidas summary::-webkit-details-marker{display:none}
+.duvidas p{color:var(--apoio);padding:0 0 20px;max-width:64ch}
+.seta{flex:none;width:24px;height:24px;position:relative}
+.seta:before,.seta:after{content:"";position:absolute;left:3px;top:11px;width:18px;height:2.5px;background:var(--tinta);transition:transform .2s}
+.seta:after{transform:rotate(90deg)}
+details[open] .seta:after{transform:rotate(0)}
+
+.pe{background:var(--tinta);color:#c3c8e4;padding:52px 0 118px;font-size:.98rem}
+.pe .w{display:grid;gap:26px}
+.pe .nome{font:800 2rem/1 var(--titulo);letter-spacing:.13em;color:#fff}
+.pe a{color:#fff}
+.pe .legal{border-top:1px solid rgba(255,255,255,.22);padding-top:18px;font-size:.9rem;max-width:90ch}
+@media(min-width:900px){.pe{padding-bottom:52px}.pe .w{grid-template-columns:1.2fr 1fr 1fr}.pe .legal{grid-column:1/-1}}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1.3fr 1fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--linha)}
+.barra .bt{min-height:50px;padding:10px 8px}
+@media(min-width:900px){.barra{display:none}}
+
+
+/* padrao UX 06/12/2026 */
+main button,main select,main [role=button],main input:not([type=checkbox]):not([type=radio]),.opt,.chip,.slot,.tab,.lk{min-height:44px}
+main button.go,main button.add,main button.plus{min-width:44px}
+a.lk,main :not(p):not(li):not(small):not(span)>a[href^="#"]:not(.btn),footer a{display:inline-flex;align-items:center;min-height:44px}
+header a.logo,header .logo{min-height:44px;display:inline-flex;align-items:center}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid currentColor!important;outline-offset:2px}
+.flb{display:block;font-size:14px;font-weight:600;margin:6px 0 -2px;text-align:left}
+.dot.off,.off .dot{background:#9aa0a6!important;box-shadow:none!important;animation:none!important}
+</style>
+<link rel="canonical" href="https://clilab-proposta.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://clilab-proposta.vercel.app/">
+<meta property="og:title" content="CLILAB Ruy Barbosa | Consultas, exames e dentista">
+<meta property="og:description" content="CLILAB, no Centro de Ruy Barbosa (BA): especialistas em dias marcados, laboratório de análises clínicas, ultrassom, exames do coração e odontologia.">
+<meta property="og:image" content="https://clilab-proposta.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "url": "https://clilab-proposta.vercel.app/", "name": "CLILAB - Centro Odonto-Médico e Laboratório Clínico", "telephone": "+5575999056759", "address": {"@type": "PostalAddress", "streetAddress": "Praça Adalberto Ribeiro Sampaio, 254, Centro", "addressLocality": "Ruy Barbosa", "addressRegion": "BA", "postalCode": "46800-000", "addressCountry": "BR"}}</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="w">
+    <a class="marca" href="#inicio" aria-label="CLILAB, início"><img src="assets/a1.webp" width="40" height="40" alt="" decoding="async"><b>CLILAB</b></a>
+    <nav class="menu" aria-label="Seções do site">
+      <a href="#clinica">A clínica</a>
+      <a href="#atendimento">Corpo clínico</a>
+      <a href="#laboratorio">Laboratório</a>
+      <a href="#imagem">Exames</a>
+      <a href="#odontologia">Odontologia</a>
+      <a href="#onde">Onde fica</a>
+    </nav>
+    <a class="bt bt-wa" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20CLILAB." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800zm-3 3.900c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.300s1 2.7 1.2 2.900c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.400l-1.9-.900c-.3-.1-.5-.2-.7.100l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.600l.4-.5.3-.500c.1-.2 0-.4 0-.500l-.9-2.100c-.2-.5-.4-.4-.6-.400z"/></svg>WhatsApp</a>
+    <button class="abre" id="abre" type="button" aria-expanded="false" aria-controls="gaveta">Menu</button>
+  </div>
+  <nav class="gaveta" id="gaveta" aria-label="Menu">
+    <a href="#clinica">A clínica</a>
+    <a href="#atendimento">Corpo clínico</a>
+    <a href="#laboratorio">Laboratório</a>
+    <a href="#imagem">Exames de imagem</a>
+    <a href="#odontologia">Odontologia</a>
+    <a href="#onde">Onde fica</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+<section class="abertura hero" id="inicio">
+  <div class="w">
+    <figure>
+      <img src="assets/a2.webp" width="800" height="940" alt="Fachada da CLILAB em Ruy Barbosa, com o letreiro CLILAB e a placa Centro Odonto-Médico e Laboratório Clínico" fetchpriority="high" decoding="async" loading="lazy">
+      <figcaption>Centro Odonto-Médico e Laboratório Clínico.</figcaption>
+    </figure>
+    <div class="fala">
+      <h1>A CLILAB cuida da saúde de Ruy Barbosa desde 2003</h1>
+      <p class="sub">Médicos especialistas, laboratório próprio e odontologia com tomografia 3D em um só endereço, na Praça Adalberto Ribeiro Sampaio.</p>
+      <div class="acoes">
+        <a class="bt bt-tinta" href="#clinica">Conhecer a clínica</a>
+        <a class="bt bt-wa" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20CLILAB." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800zm-3 3.900c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.300s1 2.7 1.2 2.900c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.400l-1.9-.900c-.3-.1-.5-.2-.7.100l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.600l.4-.5.3-.500c.1-.2 0-.4 0-.500l-.9-2.100c-.2-.5-.4-.4-.6-.400z"/></svg>Falar no WhatsApp</a>
+      </div>
+      <dl class="fatos">
+        <div><dt>2003</dt><dd>ano em que abriu</dd></div>
+        <div><dt>5,0</dt><dd>nota no Google</dd></div>
+        <div><dt>07h às 18h</dt><dd>atendimento</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="bloco clinica" id="clinica">
+  <div class="w">
+    <div class="historia">
+      <h2>Conheça a CLILAB</h2>
+      <p class="lead">Começou em 2003 como laboratório de análises clínicas. Hoje reúne médicos especialistas, dentistas e exames em um só lugar, no centro de Ruy Barbosa.</p>
+      <p class="lema">O lema da casa diz o resto: <b>“Sua saúde em primeiro lugar!”</b></p>
+    </div>
+    <div class="frentes">
+      <div><h3>Médicos especialistas</h3><p>Cardiologia, endocrinologia, urologia, dermatologia e ultrassonografia. E também psicologia, psicopedagogia e nutrição.</p><a href="#atendimento">Conhecer o corpo clínico</a></div>
+      <div><h3>Laboratório próprio</h3><p>Exames de sangue, urina e fezes feitos aqui mesmo, pelo SUS, particular ou plano de saúde.</p><a href="#laboratorio">Ver o laboratório</a></div>
+      <div><h3>Odontologia</h3><p>Quatro dentistas, dois consultórios e a tomografia em 3D, que chegou à clínica em 2026.</p><a href="#odontologia">Ver a odontologia</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco" id="atendimento" aria-labelledby="atT">
+  <div class="w">
+    <div class="quadro-topo">
+      <div>
+        <h2 id="atT">Corpo clínico</h2>
+        <p class="intro">Conheça quem atende na CLILAB e o que cada especialidade trata. Os especialistas vêm em datas marcadas, que a clínica divulga no <a href="https://www.instagram.com/clilabodontomed/" target="_blank" rel="noopener">Instagram</a>.</p>
+      </div>
+      <div class="busca">
+        <label for="q">Não sabe quem procurar?</label>
+        <div class="campo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" autocomplete="off" placeholder="Sintoma, exame ou especialidade"></div>
+        <div class="tente"><span>Por exemplo:</span>
+          <button type="button" data-q="coração">coração</button>
+          <button type="button" data-q="tireoide">tireoide</button>
+          <button type="button" data-q="pele">pele</button>
+          <button type="button" data-q="gravidez">gravidez</button>
+          <button type="button" data-q="dor de dente">dor de dente</button>
+        </div>
+      </div>
+    </div>
+    <p class="aviso" id="aviso" role="status" aria-live="polite"></p>
+
+    <div class="quadro" id="quadro">
+      <article class="linha medico" id="cardiologia" data-k="cardiologia cardiologista coracao pressao alta hipertensao palpitacao dor no peito falta de ar ecg eletrocardiograma eletro holter mapa ecocardiograma eco infarto arritmia">
+        <img class="retrato" src="assets/a3.webp" width="320" height="320" loading="lazy" alt="Dr. Leonardo Soares Carvalho" decoding="async">
+        <div class="mtxt">
+          <p class="esp">Cardiologia</p>
+          <h3 class="quem">Dr. Leonardo Soares Carvalho</h3>
+          <p class="reg">Cardiologista e ecocardiografista. CRM-BA 30.143, RQE 22246 e 23756.</p>
+          <p class="bio">A cardiologia cuida do coração e da circulação. É a especialidade de quem tem pressão alta, palpitações, dor no peito ou precisa acompanhar um problema cardíaco.</p>
+          <h4>Consultas e exames</h4>
+          <ul><li>Consulta cardiológica</li><li>Eletrocardiograma (ECG)</li><li>Ecocardiograma</li><li>Holter</li><li>MAPA</li></ul>
+          <div class="pe-m"><span class="quando">Atende em datas marcadas</span><a class="bt bt-wa" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20a%20pr%C3%B3xima%20data%20de%20Cardiologia%20com%20o%20Dr.%20Leonardo." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800zm-3 3.900c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.300s1 2.7 1.2 2.900c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.400l-1.9-.900c-.3-.1-.5-.2-.7.100l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.600l.4-.5.3-.500c.1-.2 0-.4 0-.500l-.9-2.100c-.2-.5-.4-.4-.6-.400z"/></svg>Perguntar a próxima data</a></div>
+        </div>
+      </article>
+      <article class="linha medico" id="endocrinologia" data-k="endocrinologia endocrinologista endocrino metabologia diabetes glicose acucar tireoide hipotireoidismo hipertireoidismo obesidade emagrecer peso metabolismo metabolico hormonio hormonios">
+        <img class="retrato" src="assets/a4.webp" width="320" height="320" loading="lazy" alt="Dr. Clístenes Queiroz Oliveira" decoding="async">
+        <div class="mtxt">
+          <p class="esp">Endocrinologia</p>
+          <h3 class="quem">Dr. Clístenes Queiroz Oliveira</h3>
+          <p class="reg">Endocrinologista e metabologista. CRM a confirmar.</p>
+          <p class="bio">A endocrinologia cuida dos hormônios e do metabolismo. É a especialidade de quem tem diabetes, alterações da tireoide ou dificuldade com o peso.</p>
+          <p class="bio2">Mestre pela Escola Bahiana de Medicina, onde também é professor, com formação pela UFBA e pelo Hospital das Clínicas da USP.</p>
+          <h4>Áreas de atuação</h4>
+          <ul><li>Diabetes</li><li>Doenças da tireoide</li><li>Obesidade</li><li>Distúrbios metabólicos</li></ul>
+          <h4>Formação e trajetória</h4>
+          <ul class="forma"><li>Residência e especialização em Endocrinologia e Metabologia pela UFBA/SBEM.</li><li>Extensão em Diabetes, Tireoide, Obesidade e Neuroendocrinologia pelo Hospital das Clínicas da USP.</li><li>Residência em Clínica Médica pelas Obras Sociais Irmã Dulce.</li><li>Professor adjunto da Escola Bahiana de Medicina e da UNIFACS.</li><li>Professor da Residência Médica das Obras Sociais Irmã Dulce.</li><li>Autor e editor da série de livros Yellowbook, da Editora Sanar.</li></ul>
+          <div class="pe-m"><span class="quando">Consulte as datas</span><a class="bt bt-wa" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20a%20pr%C3%B3xima%20data%20de%20Endocrinologia%20com%20o%20Dr.%20Cl%C3%ADstenes." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800zm-3 3.900c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.300s1 2.7 1.2 2.900c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.400l-1.9-.900c-.3-.1-.5-.2-.7.100l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.600l.4-.5.3-.500c.1-.2 0-.4 0-.500l-.9-2.100c-.2-.5-.4-.4-.6-.400z"/></svg>Perguntar a próxima data</a></div>
+        </div>
+      </article>
+      <article class="linha medico" id="urologia" data-k="urologia urologista prostata rim rins urina urinar pedra nos rins calculo bexiga saude do homem novembro azul">
+        <img class="retrato" src="assets/a5.webp" width="320" height="320" loading="lazy" alt="Dr. Edson Luis Rocha" decoding="async">
+        <div class="mtxt">
+          <p class="esp">Urologia</p>
+          <h3 class="quem">Dr. Edson Luis Rocha</h3>
+          <p class="reg">Urologista. CREMEB 14203.</p>
+          <p class="bio">A urologia cuida dos rins, da bexiga e das vias urinárias de homens e mulheres, e também da próstata e da saúde do homem.</p>
+          <p class="bio2">Membro efetivo da Sociedade Brasileira de Urologia.</p>
+          <div class="pe-m"><span class="quando">Atende em datas marcadas</span><a class="bt bt-wa" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20a%20pr%C3%B3xima%20data%20de%20Urologia%20com%20o%20Dr.%20Edson." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800zm-3 3.900c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.300s1 2.7 1.2 2.900c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.400l-1.9-.900c-.3-.1-.5-.2-.7.100l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.600l.4-.5.3-.500c.1-.2 0-.4 0-.500l-.9-2.100c-.2-.5-.4-.4-.6-.400z"/></svg>Perguntar a próxima data</a></div>
+        </div>
+      </article>
+      <article class="linha medico" id="dermatologia" data-k="dermatologia dermatologista pele acne espinha mancha manchas cabelo queda de cabelo calvicie tricologia unha sinal pinta verruga estetica coceira alergia">
+        <img class="retrato" src="assets/a6.webp" width="320" height="320" loading="lazy" alt="Dra. Victória Castro" decoding="async">
+        <div class="mtxt">
+          <p class="esp">Dermatologia</p>
+          <h3 class="quem">Dra. Victória Castro</h3>
+          <p class="reg">Dermatologia. CRM 45.078.</p>
+          <p class="bio">A dermatologia cuida da pele, do cabelo e das unhas, do tratamento de doenças aos cuidados estéticos.</p>
+          <h4>Áreas de atuação</h4>
+          <ul><li>Dermatologia clínica e estética</li><li>Tricologia (cabelo e couro cabeludo)</li><li>Pequenos procedimentos</li></ul>
+          <div class="pe-m"><span class="quando">Consulte as datas</span><a class="bt bt-wa" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20a%20pr%C3%B3xima%20data%20de%20Dermatologia%20com%20a%20Dra.%20Vict%C3%B3ria." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800zm-3 3.900c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.300s1 2.7 1.2 2.900c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.400l-1.9-.900c-.3-.1-.5-.2-.7.100l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.600l.4-.5.3-.500c.1-.2 0-.4 0-.500l-.9-2.100c-.2-.5-.4-.4-.6-.400z"/></svg>Perguntar a próxima data</a></div>
+        </div>
+      </article>
+      <article class="linha medico" id="ultrassonografia" data-k="ultrassom ultrassonografia usg ultrasom ultra som abdome abdominal barriga gravidez gestante gravida obstetrico bebe transvaginal pelvico mama mamas tireoide doppler prostata rins vias urinarias bolsa escrotal partes moles parede abdominal imagem">
+        <img class="retrato" src="assets/a7.webp" width="320" height="320" loading="lazy" alt="Dr. Felipe Brandão" decoding="async">
+        <div class="mtxt">
+          <p class="esp">Ultrassonografia</p>
+          <h3 class="quem">Dr. Felipe Brandão</h3>
+          <p class="reg">Ultrassonografia. CRM 46671.</p>
+          <p class="bio">A ultrassonografia é um exame de imagem sem radiação. Serve para acompanhar a gravidez e para avaliar órgãos como fígado, rins, tireoide e mamas.</p>
+          <h4>Exames realizados</h4>
+          <ul><li>Abdome total</li><li>Rins e vias urinárias</li><li>Próstata</li><li>Transvaginal</li><li>Pélvico</li><li>Obstétrico simples</li><li>Obstétrico com Doppler</li><li>Tireoide</li><li>Tireoide com Doppler</li><li>Mamas com axilas</li><li>Parede abdominal</li><li>Bolsa escrotal</li><li>Partes moles</li></ul>
+          <div class="pe-m"><span class="quando">Atende toda semana</span><a class="bt bt-wa" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20ultrassonografia." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800zm-3 3.900c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.300s1 2.7 1.2 2.900c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.400l-1.9-.900c-.3-.1-.5-.2-.7.100l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.600l.4-.5.3-.500c.1-.2 0-.4 0-.500l-.9-2.100c-.2-.5-.4-.4-.6-.400z"/></svg>Tirar dúvida no WhatsApp</a></div>
+        </div>
+      </article>
+      <div class="grupo" data-grupo>
+        <h3 class="gt">Outros cuidados</h3>
+        <div class="trio">
+        <article class="linha apoio" id="psicologia" data-k="psicologia psicologa psicologo terapia ansiedade depressao emocional saude mental estresse"><img src="assets/a8.webp" width="240" height="240" loading="lazy" alt="Vanize Sampaio" decoding="async"><div><p class="esp">Psicologia</p><h3 class="quem">Vanize Sampaio</h3><p class="reg">Psicóloga. De segunda a sexta.</p><p class="oq">Cuidado com a saúde emocional, para todas as idades.</p><a class="txt" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20Psicologia." target="_blank" rel="noopener">Tirar dúvida no WhatsApp</a></div></article>
+        <article class="linha apoio" id="psicopedagogia" data-k="psicopedagogia psicopedagoga aprendizagem aprendizado escola crianca dificuldade de aprender"><img src="assets/a9.webp" width="240" height="240" loading="lazy" alt="Marta Pires" decoding="async"><div><p class="esp">Psicopedagogia</p><h3 class="quem">Marta Pires</h3><p class="reg">Psicopedagoga. De segunda a sexta.</p><p class="oq">Acompanha quem tem dificuldade para aprender, na escola e fora dela.</p><a class="txt" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20Psicopedagogia." target="_blank" rel="noopener">Tirar dúvida no WhatsApp</a></div></article>
+        <article class="linha apoio" id="nutricao" data-k="nutricao nutricionista dieta alimentacao emagrecer peso reeducacao alimentar"><img src="assets/a10.webp" width="240" height="240" loading="lazy" alt="Luciana Lefundes" decoding="async"><div><p class="esp">Nutrição</p><h3 class="quem">Luciana Lefundes</h3><p class="reg">Nutricionista. De segunda a sexta.</p><p class="oq">Orientação alimentar para a saúde e para o dia a dia.</p><a class="txt" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20Nutri%C3%A7%C3%A3o." target="_blank" rel="noopener">Tirar dúvida no WhatsApp</a></div></article>
+        </div>
+      </div>
+      <div class="grupo" data-grupo>
+        <h3 class="gt">Também na CLILAB</h3>
+        <a class="linha atalho" id="dentistas" data-k="odontologia dentista dente dentes dor de dente aparelho ortodontia ortodontista canal endodontia gengiva periodontia restauracao carie extracao siso cirurgia oral limpeza sorriso boca bucal" href="#odontologia"><span class="esp">Odontologia</span><span class="quem">Quatro dentistas e dois consultórios</span><span class="vai" aria-hidden="true"></span></a>
+        <a class="linha atalho" id="lab-linha" data-k="laboratorio exame exames exame de sangue sangue hemograma glicemia colesterol triglicerideos triglicerides ureia creatinina acido urico tgo tgp ggt psa urina sumario de urina fezes parasitologico hormonio hormonios sorologia bioquimica check-up checkup check up jejum coleta resultado sus" href="#laboratorio"><span class="esp">Laboratório</span><span class="quem">Exames de sangue, urina e fezes</span><span class="vai" aria-hidden="true"></span></a>
+        <a class="linha atalho" id="tomo-linha" data-k="tomografia cone beam radiologia odontologica raio x raio-x radiografia panoramica 3d implante" href="#imagem"><span class="esp">Tomografia odontológica</span><span class="quem">Cone Beam, imagem em 3D</span><span class="vai" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco lab" id="laboratorio">
+  <div class="w">
+    <div>
+      <h2>O laboratório que deu nome à clínica</h2>
+      <p class="intro">A CLILAB nasceu em 2003 como laboratório de análises clínicas. Os exames de rotina são feitos aqui mesmo, em Ruy Barbosa.</p>
+      <ul class="tres">
+        <li><b>SUS, particular e planos de saúde</b><span>Pergunte à recepção se o seu plano é aceito.</span></li>
+        <li><b>Aberto a partir das 07h</b><span>Alguns exames pedem jejum ou preparo. A recepção orienta caso a caso.</span></li>
+        <li><b>Check-ups em campanha</b><span>Pacotes de exames em datas como o Novembro Azul.</span></li>
+      </ul>
+      <a class="bt bt-wa" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20exames%20de%20laborat%C3%B3rio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800zm-3 3.900c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.300s1 2.7 1.2 2.900c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.400l-1.9-.900c-.3-.1-.5-.2-.7.100l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.600l.4-.5.3-.500c.1-.2 0-.4 0-.500l-.9-2.100c-.2-.5-.4-.4-.6-.400z"/></svg>Tirar dúvida sobre um exame</a>
+    </div>
+    <div>
+      <h3>Alguns exames que o laboratório faz</h3>
+      <ul class="exames"><li>Hemograma</li><li>Glicemia</li><li>Colesterol total e frações</li><li>Triglicerídeos</li><li>Ureia</li><li>Creatinina</li><li>Ácido úrico</li><li>TGO e TGP</li><li>GGT</li><li>PSA total e livre</li><li>Sumário de urina</li><li>Parasitológico de fezes</li></ul>
+      <p class="rodape-lista">E também exames de hormônios, sorologia e imunologia, microbiologia e imuno-hematologia. Se o seu não está na lista, pergunte.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloco imagem" id="imagem">
+  <div class="w">
+    <div class="cab"><h2>Exames de imagem sem sair da cidade</h2></div>
+    <div class="tomo">
+      <img src="assets/a11.webp" width="720" height="900" loading="lazy" alt="Tomógrafo odontológico Cone Beam instalado na CLILAB" decoding="async">
+      <div>
+        <span class="novo">Novo na CLILAB</span>
+        <h3>A tomografia odontológica em 3D chegou a Ruy Barbosa</h3>
+        <p>O tomógrafo Cone Beam gera imagens tridimensionais de alta precisão. Com elas, o diagnóstico fica mais certeiro e o planejamento do tratamento, mais seguro.</p>
+        <p class="fonte">A novidade foi notícia: <a href="https://www.instagram.com/ruybarbosanoticias/reel/DgfJSIfR17B/" target="_blank" rel="noopener">veja a reportagem da Ruy Barbosa Notícias</a> com o Dr. Claudionor Oliveira.</p>
+        <a class="bt bt-tinta" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20a%20tomografia%20odontol%C3%B3gica." target="_blank" rel="noopener">Saber mais pelo WhatsApp</a>
+      </div>
+    </div>
+    <div class="listas">
+      <div>
+        <h3>Ultrassonografia</h3>
+        <ul class="expl"><li><b>Abdome total, rins e vias urinárias</b><span>Avalia fígado, vesícula, rins e bexiga.</span></li><li><b>Obstétrico, simples e com Doppler</b><span>Acompanha o bebê durante a gravidez.</span></li><li><b>Transvaginal e pélvico</b><span>Avalia útero e ovários.</span></li><li><b>Tireoide e mamas</b><span>Investiga nódulos e alterações.</span></li><li><b>Próstata, bolsa escrotal e partes moles</b></li></ul>
+        <p class="com">Com o Dr. Felipe Brandão, toda semana.</p>
+      </div>
+      <div>
+        <h3>Exames do coração</h3>
+        <ul class="expl"><li><b>Eletrocardiograma (ECG)</b><span>Registra a atividade elétrica do coração em poucos minutos.</span></li><li><b>Ecocardiograma</b><span>Ultrassom do coração, que mostra as válvulas e o músculo em movimento.</span></li><li><b>Holter</b><span>Grava os batimentos durante 24 horas, na rotina normal da pessoa.</span></li><li><b>MAPA</b><span>Mede a pressão várias vezes ao longo de 24 horas.</span></li></ul>
+        <p class="com">Com o Dr. Leonardo Soares Carvalho, em datas marcadas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco odonto" id="odontologia">
+  <div class="w">
+    <div>
+      <h2>CLILAB Odontológica</h2>
+      <p class="intro">Dois consultórios, quatro dentistas e radiologia própria. A missão da equipe é cuidar da sua saúde bucal com qualidade, conforto e segurança.</p>
+      <a class="bt bt-tinta" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20odontologia." target="_blank" rel="noopener">Falar com a odontologia</a>
+    </div>
+    <div>
+      <ul class="equipe">
+        <li><img src="assets/a12.webp" width="210" height="210" loading="lazy" alt="Dr. Claudionor Oliveira" decoding="async"><b>Dr. Claudionor Oliveira</b><span>Ortodontia e radiologia</span></li>
+        <li><img src="assets/a13.webp" width="210" height="210" loading="lazy" alt="Dra. Cíntia Galvão" decoding="async"><b>Dra. Cíntia Galvão</b><span>Cirurgiã-dentista</span></li>
+        <li><img src="assets/a14.webp" width="210" height="210" loading="lazy" alt="Dra. Maria Eduarda" decoding="async"><b>Dra. Maria Eduarda</b><span>Cirurgiã-dentista</span></li>
+        <li><img src="assets/a15.webp" width="210" height="210" loading="lazy" alt="Dra. Verônica Borges" decoding="async"><b>Dra. Verônica Borges</b><span>Cirurgiã-dentista</span></li>
+      </ul>
+      <p class="trat" style="margin-top:40px">Ortodontia, restaurações, canal, tratamento de gengiva, cirurgia oral, radiografia e tomografia.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloco vozes" id="avaliacoes">
+  <div class="w">
+    <div><h2>Nota 5,0 no Google</h2></div>
+    <blockquote><p>“Equipe treinada, gentil e análises de confiança. Nota 10000.”</p><footer><span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span><b>Alexandra Oliveira</b>, no Google</footer></blockquote>
+    <blockquote><p>“Excelente clínica odontológica, laboratório médico.”</p><footer><span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span><b>Renata de Araujo</b>, no Google</footer></blockquote>
+  </div>
+</section>
+
+<section class="bloco onde" id="onde">
+  <div class="w">
+    <div>
+      <h2>Onde fica e como falar</h2>
+      <address class="endereco">Praça Adalberto Ribeiro Sampaio, 254<br>Centro, Ruy Barbosa, Bahia</address>
+      <dl class="contatos">
+        <div><dt>WhatsApp</dt><dd>(75) 99905-6759<br>(75) 99862-2065</dd></div>
+        <div><dt>Telefone</dt><dd>(75) 3252-1199</dd></div>
+        <div><dt>Horário</dt><dd>Das 07h às 18h<small>Sábado e domingo: a confirmar com a recepção.</small></dd></div>
+        <div><dt>E-mail</dt><dd>recepcaoclilab@gmail.com</dd></div>
+        <div><dt>Instagram</dt><dd>@clilabodontomed<small>Datas dos especialistas, campanhas e novidades.</small></dd></div>
+      </dl>
+      <div class="acoes">
+        <a class="bt bt-wa" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20CLILAB." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800zm-3 3.900c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.300s1 2.7 1.2 2.900c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.400l-1.9-.900c-.3-.1-.5-.2-.7.100l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.600l.4-.5.3-.500c.1-.2 0-.4 0-.500l-.9-2.100c-.2-.5-.4-.4-.6-.400z"/></svg>Chamar no WhatsApp</a>
+        <a class="bt bt-tinta" href="tel:+557532521199"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Ligar para a clínica</a>
+        <a class="bt bt-linha" href="https://www.google.com/maps/dir/?api=1&destination=Pra%C3%A7a+Adalberto+Ribeiro+Sampaio%2C+254%2C+Centro%2C+Ruy+Barbosa+-+BA" target="_blank" rel="noopener">Traçar a rota</a>
+        <a class="bt bt-linha" href="https://www.instagram.com/clilabodontomed/" target="_blank" rel="noopener">Seguir no Instagram</a>
+      </div>
+    </div>
+    <div>
+      <img class="foto-rua" src="assets/a16.webp" width="800" height="600" loading="lazy" alt="A CLILAB vista de cima, com a entrada e a calçada" decoding="async">
+      <div class="mapa"><p>Praça Adalberto Ribeiro Sampaio, 254, Centro, Ruy Barbosa, BA</p><iframe title="Mapa: CLILAB, Praça Adalberto Ribeiro Sampaio, 254, Ruy Barbosa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pra%C3%A7a+Adalberto+Ribeiro+Sampaio,+254,+Centro,+Ruy+Barbosa+-+BA&z=17&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco" id="duvidas">
+  <div class="w duvidas">
+    <h2>Dúvidas comuns</h2>
+    <details><summary>Como marco uma consulta ou um exame?<span class="seta" aria-hidden="true"></span></summary><p>Direto com a recepção, pelo WhatsApp (75) 99905-6759 ou (75) 99862-2065, pelo telefone (75) 3252-1199 ou pessoalmente. Os botões de WhatsApp deste site levam direto à recepção.</p></details>
+    <details><summary>Os especialistas atendem todos os dias?<span class="seta" aria-hidden="true"></span></summary><p>Não. Vários especialistas vêm em datas marcadas, que a clínica divulga no Instagram. Psicologia, psicopedagogia e nutrição atendem de segunda a sexta, e o ultrassom é semanal.</p></details>
+    <details><summary>A CLILAB atende pelo SUS ou por plano de saúde?<span class="seta" aria-hidden="true"></span></summary><p>O cadastro nacional de saúde (CNES) informa atendimento pelo SUS nos exames de laboratório, além de particular e planos de saúde. Confirme o seu caso com a recepção.</p></details>
+    <details><summary>Preciso de pedido médico para fazer exame?<span class="seta" aria-hidden="true"></span></summary><p>Depende do exame e de como ele será pago. Envie uma foto do pedido pelo WhatsApp e a recepção orienta.</p></details>
+  </div>
+</section>
+</main>
+
+<div class="barra" role="navigation" aria-label="Contato rápido">
+  <a class="bt bt-wa" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20CLILAB." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800zm-3 3.900c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.300s1 2.7 1.2 2.900c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.400l-1.9-.900c-.3-.1-.5-.2-.7.100l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.600l.4-.5.3-.500c.1-.2 0-.4 0-.500l-.9-2.100c-.2-.5-.4-.4-.6-.400z"/></svg>WhatsApp</a>
+  <a class="bt bt-tinta" href="tel:+557532521199"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Ligar</a>
+</div>
+
+<footer class="pe">
+  <div class="w">
+    <div><p class="nome">CLILAB</p><p style="margin-top:10px">Centro Odonto-Médico e Laboratório Clínico</p><p>Sua saúde em primeiro lugar!</p></div>
+    <div><p>Praça Adalberto Ribeiro Sampaio, 254<br>Centro, Ruy Barbosa, BA<br>CEP 46800-000</p></div>
+    <div><p>(75) 99905-6759<br>(75) 99862-2065<br>(75) 3252-1199<br>recepcaoclilab@gmail.com</p></div>
+    <p class="legal">Carivaldo Batista de Oliveira Junior LTDA. CNPJ 05.764.795/0001-28. CNES 3080560. As informações deste site são de divulgação e não substituem a consulta com um profissional de saúde. Datas, valores e convênios devem ser confirmados com a recepção.</p>
+  </div>
+</footer>
+
+
+<script>
+(function(){
+  var WA='https://wa.me/5575999056759';
+  var ab=document.getElementById('abre'),gv=document.getElementById('gaveta');
+  function fecha(){gv.classList.remove('aberta');ab.setAttribute('aria-expanded','false');ab.textContent='Menu';}
+  ab.addEventListener('click',function(){if(gv.classList.contains('aberta')){fecha();}else{gv.classList.add('aberta');ab.setAttribute('aria-expanded','true');ab.textContent='Fechar';}});
+  gv.addEventListener('click',function(e){if(e.target.tagName==='A')fecha();});
+
+  function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();}
+  var linhas=[].slice.call(document.querySelectorAll('#quadro .linha'));
+  linhas.forEach(function(l){l._n=norm(l.querySelector('.esp').textContent+' '+l.querySelector('.quem').textContent+' '+l.getAttribute('data-k'));});
+  var q=document.getElementById('q'),aviso=document.getElementById('aviso');
+  var FRACAS=['de','do','da','no','na','para','com','um','uma','os','as','meu','minha','exame','dor','estou','tenho','sinto'];
+  function grupos(){[].forEach.call(document.querySelectorAll('[data-grupo]'),function(g){g.hidden=![].some.call(g.querySelectorAll('.linha'),function(l){return !l.hidden;});});}
+  function limpa(){q.value='';filtra();}
+  function filtra(){
+    var v=norm(q.value);aviso.textContent='';
+    if(v.length<2){linhas.forEach(function(l){l.hidden=false;});grupos();return;}
+    var ws=v.split(' ').filter(function(w){return w.length>1&&FRACAS.indexOf(w)<0;});
+    if(!ws.length)ws=v.split(' ');
+    var achou=[];
+    linhas.forEach(function(l){var p=0;if(l._n.indexOf(v)>=0)p+=5;ws.forEach(function(w){if(l._n.indexOf(w)>=0)p+=2;else if(w.length>5&&l._n.indexOf(w.slice(0,w.length-1))>=0)p+=1;});l._p=p;if(p>0)achou.push(l);});
+    var max=0;achou.forEach(function(l){if(l._p>max)max=l._p;});
+    achou=achou.filter(function(l){return l._p>=5||l._p===max;});
+    linhas.forEach(function(l){l.hidden=achou.indexOf(l)<0;});grupos();
+    var termo=q.value.trim();
+    if(!achou.length){
+      linhas.forEach(function(l){l.hidden=false;});grupos();
+      aviso.appendChild(document.createTextNode('Não achamos "'+termo+'" no quadro, mas a clínica pode atender. '));
+      var a=document.createElement('a');a.textContent='Pergunte pelo WhatsApp';a.href=WA+'?text='+encodeURIComponent('Olá! Vim pelo site da CLILAB. Vocês atendem: '+termo+'?');a.target='_blank';a.rel='noopener';aviso.appendChild(a);aviso.appendChild(document.createTextNode('.'));
+    }else{
+      aviso.appendChild(document.createTextNode(achou.length===1?'1 resultado para "'+termo+'".':achou.length+' resultados para "'+termo+'".'));
+      
+    }
+    var b=document.createElement('button');b.type='button';b.textContent='Ver o quadro todo';b.addEventListener('click',limpa);aviso.appendChild(b);
+  }
+  q.addEventListener('input',filtra);q.addEventListener('search',filtra);
+  [].forEach.call(document.querySelectorAll('.tente button'),function(c){c.addEventListener('click',function(){q.value=c.getAttribute('data-q');filtra();});});
+})();
+</script>
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:400 800;font-display:swap;src:url(assets/a17.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/a18.woff2) format('woff2')}
+
+</style>
+<noscript><style>.rv,.rev,.reveal,[data-rv]{opacity:1!important;transform:none!important}</style></noscript>
+</body>
+</html>
