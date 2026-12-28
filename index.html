@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CLILAB Ruy Barbosa | Consultas, exames e dentista</title>
+<title>CLILAB Ruy Barbosa | Consultas, exames e odontologia</title>
 <meta name="description" content="CLILAB, no Centro de Ruy Barbosa (BA): clínica médica e especialistas, laboratório de análises clínicas, ultrassom, exames do coração e odontologia.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#191d4d">
@@ -197,13 +197,13 @@ a{color:var(--azul)}
 /* odontologia */
 .odonto{background:var(--parede)}
 .odonto .w{display:grid;gap:40px}
-.equipe{display:grid;grid-template-columns:1fr 1fr;gap:26px 18px;margin:0;padding:0;list-style:none}
-.equipe img{width:100%;max-width:190px;aspect-ratio:1;border-radius:50%;object-fit:cover}
-.equipe b{display:block;font:700 1.16rem/1.2 var(--titulo);color:var(--tinta);margin-top:12px;letter-spacing:-.01em}
-.equipe span{display:block;color:var(--apoio);font-size:.95rem;line-height:1.35;margin-top:3px}
+.espt{font-size:1.5rem;padding-bottom:10px;border-bottom:2px solid var(--tinta)}
+.espod{list-style:none;margin:0;padding:0}
+.espod li{padding:12px 0;border-bottom:1px solid var(--linha);font-weight:600;color:var(--tinta)}
+.abertura .sub2{font-size:1rem;margin-top:10px}
 .trat{font:600 clamp(1.25rem,2.6vw,1.7rem)/1.35 var(--titulo);color:var(--tinta);letter-spacing:-.015em;max-width:30ch}
 .odonto .bt{margin-top:24px}
-@media(min-width:900px){.odonto .w{grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}.equipe{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:900px){.odonto .w{grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}.espod{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}}
 
 /* avaliações */
 .vozes .w{display:grid;gap:36px}
@@ -266,7 +266,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://clilab-proposta.vercel.app/">
-<meta property="og:title" content="CLILAB Ruy Barbosa | Consultas, exames e dentista">
+<meta property="og:title" content="CLILAB Ruy Barbosa | Consultas, exames e odontologia">
 <meta property="og:description" content="CLILAB, no Centro de Ruy Barbosa (BA): clínica médica e especialistas, laboratório de análises clínicas, ultrassom, exames do coração e odontologia.">
 <meta property="og:image" content="https://clilab-proposta.vercel.app/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -309,7 +309,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     </figure>
     <div class="fala">
       <h1>A CLILAB cuida da saúde de Ruy Barbosa desde 2003</h1>
-      <p class="sub">Médicos especialistas, laboratório próprio e odontologia com tomografia 3D em um só endereço, na Praça Adalberto Ribeiro Sampaio.</p>
+      <p class="sub">Médicos especialistas, laboratório próprio e odontologia especializada em um só endereço, na Praça Adalberto Ribeiro Sampaio.</p>
+      <p class="sub sub2">Serviço de radiologia completo para todos os dentistas parceiros de Ruy Barbosa e região.</p>
       <div class="acoes">
         <a class="bt bt-tinta" href="#clinica">Conhecer a clínica</a>
         <a class="bt bt-wa" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20CLILAB." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.3 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800zm-3 3.900c-.2 0-.5 0-.7.3-.3.3-1 1-1 2.300s1 2.7 1.2 2.900c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5 0 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.400l-1.9-.900c-.3-.1-.5-.2-.7.100l-.9 1.100c-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.600l.4-.5.3-.500c.1-.2 0-.4 0-.500l-.9-2.100c-.2-.5-.4-.4-.6-.400z"/></svg>Falar no WhatsApp</a>
@@ -333,7 +334,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     <div class="frentes">
       <div><h3>Médicos especialistas</h3><p>Clínica médica, clínica geral, medicina preventiva, medicina da dor, cardiologia, endocrinologia, urologia, dermatologia, pediatria, ginecologia, neurologia e ultrassonografia. E também psicologia, psicopedagogia e nutrição.</p><a href="#atendimento">Conhecer o corpo clínico</a></div>
       <div><h3>Laboratório próprio</h3><p>Exames de sangue, urina e fezes feitos aqui mesmo, pelo SUS, particular ou plano de saúde.</p><a href="#laboratorio">Ver o laboratório</a></div>
-      <div><h3>Odontologia</h3><p>Quatro dentistas, dois consultórios e a tomografia em 3D, que chegou à clínica em 2026.</p><a href="#odontologia">Ver a odontologia</a></div>
+      <div><h3>Odontologia</h3><p>Estrutura ampla e moderna, com uma equipe de profissionais experientes e qualificados para lhe entregar o melhor tratamento dentário.</p><a href="#odontologia">Ver a odontologia</a></div>
     </div>
   </div>
 </section>
@@ -461,7 +462,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       </div>
       <div class="grupo" data-grupo>
         <h3 class="gt">Também na CLILAB</h3>
-        <a class="linha atalho" id="dentistas" data-k="odontologia dentista dente dentes dor de dente aparelho ortodontia ortodontista canal endodontia gengiva periodontia restauracao carie extracao siso cirurgia oral limpeza sorriso boca bucal" href="#odontologia"><span class="esp">Odontologia</span><span class="quem">Quatro dentistas e dois consultórios</span><span class="vai" aria-hidden="true"></span></a>
+        <a class="linha atalho" id="dentistas" data-k="odontologia dentista dente dentes dor de dente aparelho ortodontia ortodontista canal endodontia gengiva periodontia restauracao carie extracao siso cirurgia oral limpeza sorriso boca bucal implante implantes protese dentadura lente lentes de contato faceta facetas resina dtm mandibula ortopedia funcional maxilares prevencao" href="#odontologia"><span class="esp">Odontologia</span><span class="quem">Ortodontia, implantes, canal, estética e mais</span><span class="vai" aria-hidden="true"></span></a>
         <a class="linha atalho" id="lab-linha" data-k="laboratorio exame exames exame de sangue sangue hemograma glicemia colesterol triglicerideos triglicerides ureia creatinina acido urico tgo tgp ggt psa urina sumario de urina fezes parasitologico hormonio hormonios sorologia bioquimica check-up checkup check up jejum coleta resultado sus" href="#laboratorio"><span class="esp">Laboratório</span><span class="quem">Exames de sangue, urina e fezes</span><span class="vai" aria-hidden="true"></span></a>
         <a class="linha atalho" id="tomo-linha" data-k="tomografia cone beam radiologia odontologica raio x raio-x radiografia panoramica 3d implante" href="#imagem"><span class="esp">Tomografia odontológica</span><span class="quem">Cone Beam, imagem em 3D</span><span class="vai" aria-hidden="true"></span></a>
       </div>
@@ -498,7 +499,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
         <span class="novo">Novo na CLILAB</span>
         <h3>A tomografia odontológica em 3D chegou a Ruy Barbosa</h3>
         <p>O tomógrafo Cone Beam gera imagens tridimensionais de alta precisão. Com elas, o diagnóstico fica mais certeiro e o planejamento do tratamento, mais seguro.</p>
-        <p class="fonte">A novidade foi notícia: <a href="https://www.instagram.com/ruybarbosanoticias/reel/DgfJSIfR17B/" target="_blank" rel="noopener">veja a reportagem da Ruy Barbosa Notícias</a> com o Dr. Claudionor Oliveira.</p>
+        <p class="fonte">A novidade foi notícia: <a href="https://www.instagram.com/ruybarbosanoticias/reel/DgfJSIfR17B/" target="_blank" rel="noopener">veja a reportagem da Ruy Barbosa Notícias</a>.</p>
         <a class="bt bt-tinta" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20a%20tomografia%20odontol%C3%B3gica." target="_blank" rel="noopener">Saber mais pelo WhatsApp</a>
       </div>
     </div>
@@ -521,17 +522,23 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   <div class="w">
     <div>
       <h2>CLILAB Odontológica</h2>
-      <p class="intro">Dois consultórios, quatro dentistas e radiologia própria. A missão da equipe é cuidar da sua saúde bucal com qualidade, conforto e segurança.</p>
+      <p class="intro">Odontologia especializada, com radiologia própria. A missão da equipe é cuidar da sua saúde bucal com qualidade, conforto e segurança.</p>
       <a class="bt bt-tinta" href="https://wa.me/5575999056759?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20odontologia." target="_blank" rel="noopener">Falar com a odontologia</a>
     </div>
     <div>
-      <ul class="equipe">
-        <li><img src="assets/a14.webp" width="210" height="210" loading="lazy" alt="Dr. Claudionor Oliveira" decoding="async"><b>Dr. Claudionor Oliveira</b><span>Ortodontia e radiologia</span></li>
-        <li><img src="assets/a15.webp" width="210" height="210" loading="lazy" alt="Dra. Cíntia Galvão" decoding="async"><b>Dra. Cíntia Galvão</b><span>Cirurgiã-dentista</span></li>
-        <li><img src="assets/a16.webp" width="210" height="210" loading="lazy" alt="Dra. Maria Eduarda" decoding="async"><b>Dra. Maria Eduarda</b><span>Cirurgiã-dentista</span></li>
-        <li><img src="assets/a17.webp" width="210" height="210" loading="lazy" alt="Dra. Verônica Borges" decoding="async"><b>Dra. Verônica Borges</b><span>Cirurgiã-dentista</span></li>
+      <h3 class="espt">Especialidades odontológicas</h3>
+      <ul class="espod">
+        <li>Ortodontia e Ortopedia Funcional dos Maxilares</li>
+        <li>Implantes dentários</li>
+        <li>Prótese</li>
+        <li>Endodontia (canal)</li>
+        <li>Cirurgia</li>
+        <li>Restaurações estéticas</li>
+        <li>Lentes de contato</li>
+        <li>Facetas de resina</li>
+        <li>DTM (disfunção temporomandibular)</li>
+        <li>Prevenção</li>
       </ul>
-      <p class="trat" style="margin-top:40px">Ortodontia, restaurações, canal, tratamento de gengiva, cirurgia oral, radiografia e tomografia.</p>
     </div>
   </div>
 </section>
@@ -564,7 +571,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       </div>
     </div>
     <div>
-      <img class="foto-rua" src="assets/a18.webp" width="800" height="600" loading="lazy" alt="A CLILAB vista de cima, com a entrada e a calçada" decoding="async">
+      <img class="foto-rua" src="assets/a14.webp" width="800" height="600" loading="lazy" alt="A CLILAB vista de cima, com a entrada e a calçada" decoding="async">
       <div class="mapa"><p>Praça Adalberto Ribeiro Sampaio, 254, Centro, Ruy Barbosa, BA</p><iframe title="Mapa: CLILAB, Praça Adalberto Ribeiro Sampaio, 254, Ruy Barbosa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pra%C3%A7a+Adalberto+Ribeiro+Sampaio,+254,+Centro,+Ruy+Barbosa+-+BA&z=17&output=embed"></iframe></div>
     </div>
   </div>
@@ -637,8 +644,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 })();
 </script>
 <style>
-@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:400 800;font-display:swap;src:url(assets/a19.woff2) format('woff2')}
-@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/a20.woff2) format('woff2')}
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:400 800;font-display:swap;src:url(assets/a15.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/a16.woff2) format('woff2')}
 
 </style>
 <noscript><style>.rv,.rev,.reveal,[data-rv]{opacity:1!important;transform:none!important}</style></noscript>
