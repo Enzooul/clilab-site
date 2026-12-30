@@ -64,7 +64,7 @@ a{color:var(--azul)}
 .abertura{background:var(--parede)}
 .abertura .w{display:grid;padding-top:0;padding-bottom:44px}
 .abertura figure{margin:0 -20px}
-.abertura figure img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 46%}
+.abertura figure img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 30%}
 .abertura figcaption{font-size:.88rem;color:var(--apoio);padding:8px 20px 0}
 .abertura .fala{padding-top:26px}
 .abertura .sub{font-size:1.14rem;color:var(--apoio);margin-top:18px;max-width:44ch}
@@ -77,7 +77,7 @@ a{color:var(--azul)}
  .abertura .w{grid-template-columns:1.08fr .92fr;column-gap:64px;align-items:end;padding-top:56px;padding-bottom:72px}
  .abertura figure{margin:0;grid-column:2;grid-row:1;position:relative}
  .abertura figure:before{content:"";position:absolute;left:-18px;bottom:26px;width:60%;height:58%;background:var(--vidro);z-index:0}
- .abertura figure img{aspect-ratio:4/5;position:relative;z-index:1;object-position:50% 40%}
+ .abertura figure img{aspect-ratio:1/1;position:relative;z-index:1;object-position:4% 50%}
  .abertura figcaption{padding:10px 0 0;position:relative;z-index:1}
  .abertura .fala{grid-column:1;grid-row:1;padding:0 0 30px}
  .fatos{column-gap:44px}
@@ -172,6 +172,14 @@ a{color:var(--azul)}
 .exames{list-style:none;padding:0;margin:14px 0 0;columns:2;column-gap:28px}
 .exames li{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.2);break-inside:avoid;color:#fff}
 .areas{color:#c3c8e4;margin-top:10px}
+.lab .mais{margin-top:34px}
+.exames.um{columns:1}
+.rt{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center;padding-top:28px;border-top:1px solid rgba(255,255,255,.22)}
+.rt img{width:96px;height:96px;border-radius:50%;object-fit:cover;background:#fff}
+.rt-n{font:700 1.35rem/1.15 var(--titulo);color:#fff;letter-spacing:-.01em}
+.rt-f{color:var(--vidro);font-weight:700;margin-top:4px}
+.rt-r{color:#c3c8e4;font-size:.98rem;margin-top:2px}
+@media(min-width:900px){.rt{grid-column:1/-1;grid-template-columns:120px minmax(0,1fr);gap:24px}.rt img{width:120px;height:120px}}
 .lab .rodape-lista{color:#c3c8e4;margin-top:18px;font-size:.98rem}
 @media(min-width:900px){.lab .w{grid-template-columns:1fr 1fr;gap:80px;align-items:start}}
 
@@ -305,7 +313,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <section class="abertura hero" id="inicio">
   <div class="w">
     <figure>
-      <img src="assets/a2.webp" width="800" height="940" alt="Fachada da CLILAB em Ruy Barbosa, com o letreiro CLILAB e a placa Centro Odonto-Médico e Laboratório Clínico" fetchpriority="high" decoding="async" loading="lazy">
+      <img src="assets/a2.webp" width="1000" height="806" alt="Fachada da CLILAB em Ruy Barbosa, com o letreiro CLILAB e a placa Centro Odonto-Médico e Laboratório Clínico" fetchpriority="high" decoding="async" loading="lazy">
       <figcaption>Centro Odonto-Médico e Laboratório Clínico.</figcaption>
     </figure>
     <div class="fala">
@@ -464,7 +472,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       <div class="grupo" data-grupo>
         <h3 class="gt">Também na CLILAB</h3>
         <a class="linha atalho" id="dentistas" data-k="odontologia dentista dente dentes dor de dente aparelho ortodontia ortodontista canal endodontia gengiva periodontia restauracao carie extracao siso cirurgia oral limpeza sorriso boca bucal implante implantes protese dentadura lente lentes de contato faceta facetas resina dtm mandibula ortopedia funcional maxilares prevencao" href="#odontologia"><span class="esp">Odontologia</span><span class="quem">Ortodontia, implantes, canal, estética e mais</span><span class="vai" aria-hidden="true"></span></a>
-        <a class="linha atalho" id="lab-linha" data-k="laboratorio exame exames exame de sangue sangue hemograma glicemia colesterol triglicerideos triglicerides ureia creatinina acido urico tgo tgp ggt psa urina sumario de urina fezes parasitologico hormonio hormonios sorologia bioquimica check-up checkup check up jejum coleta resultado sus" href="#laboratorio"><span class="esp">Laboratório</span><span class="quem">Exames de sangue, urina e fezes</span><span class="vai" aria-hidden="true"></span></a>
+        <a class="linha atalho" id="lab-linha" data-k="laboratorio exame exames exame de sangue sangue hemograma glicemia colesterol triglicerideos triglicerides ureia creatinina acido urico tgo tgp ggt psa urina sumario de urina fezes parasitologico hormonio hormonios sorologia bioquimica check-up checkup check up jejum coleta resultado sus dna teste de paternidade paternidade toxicologico cnh carteira de motorista sexagem fetal sexo do bebe cultura culturas urocultura bioquimico analises clinicas" href="#laboratorio"><span class="esp">Laboratório</span><span class="quem">Exames de sangue, urina e fezes</span><span class="vai" aria-hidden="true"></span></a>
         <a class="linha atalho" id="tomo-linha" data-k="tomografia cone beam radiologia odontologica raio x raio-x radiografia panoramica 3d implante" href="#imagem"><span class="esp">Tomografia odontológica</span><span class="quem">Cone Beam, imagem em 3D</span><span class="vai" aria-hidden="true"></span></a>
       </div>
     </div>
@@ -475,8 +483,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   <div class="w">
     <div>
       <h2>O laboratório que deu nome à clínica</h2>
-      <p class="intro">A CLILAB nasceu em 2003 como laboratório de análises clínicas. Os exames de rotina são feitos aqui mesmo, em Ruy Barbosa.</p>
+      <p class="intro">A CLILAB nasceu em 2003 como laboratório de análises clínicas. Faz exames de rotina e especializados, de média e alta complexidade, aqui mesmo em Ruy Barbosa.</p>
       <ul class="tres">
+        <li><b>Laboratório totalmente automatizado</b><span>Com controle de qualidade interno e externo.</span></li>
         <li><b>SUS, particular e planos de saúde</b><span>Pergunte à recepção se o seu plano é aceito.</span></li>
         <li><b>Aberto a partir das 07h</b><span>Alguns exames pedem jejum ou preparo. A recepção orienta caso a caso.</span></li>
         <li><b>Check-ups em campanha</b><span>Pacotes de exames em datas como o Novembro Azul.</span></li>
@@ -487,6 +496,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       <h3>Alguns exames que o laboratório faz</h3>
       <ul class="exames"><li>Hemograma</li><li>Glicemia</li><li>Colesterol total e frações</li><li>Triglicerídeos</li><li>Ureia</li><li>Creatinina</li><li>Ácido úrico</li><li>TGO e TGP</li><li>GGT</li><li>PSA total e livre</li><li>Sumário de urina</li><li>Parasitológico de fezes</li></ul>
       <p class="rodape-lista">E também exames de hormônios, sorologia e imunologia, microbiologia e imuno-hematologia. Se o seu não está na lista, pergunte.</p>
+      <h3 class="mais">Exames especiais</h3>
+      <ul class="exames um"><li>Exame de DNA (teste de paternidade)</li><li>Toxicológico para carteira de motorista (CNH)</li><li>Sexagem fetal</li><li>Culturas</li></ul>
+    </div>
+    <div class="rt">
+      <img src="assets/a13.webp" width="240" height="240" loading="lazy" alt="Dr. Carivaldo Oliveira" decoding="async">
+      <div><p class="rt-n">Dr. Carivaldo Oliveira</p><p class="rt-f">Responsável técnico pelo laboratório</p><p class="rt-r">Bioquímico, especialista em Análises Clínicas. CRF-2976.</p></div>
     </div>
   </div>
 </section>
@@ -495,7 +510,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   <div class="w">
     <div class="cab"><h2>Exames de imagem sem sair da cidade</h2></div>
     <div class="tomo">
-      <img src="assets/a13.webp" width="720" height="900" loading="lazy" alt="Tomógrafo odontológico Cone Beam instalado na CLILAB" decoding="async">
+      <img src="assets/a14.webp" width="720" height="900" loading="lazy" alt="Tomógrafo odontológico Cone Beam instalado na CLILAB" decoding="async">
       <div>
         <span class="novo">Novo na CLILAB</span>
         <h3>A tomografia odontológica em 3D chegou a Ruy Barbosa</h3>
@@ -572,7 +587,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       </div>
     </div>
     <div>
-      <img class="foto-rua" src="assets/a14.webp" width="800" height="600" loading="lazy" alt="A CLILAB vista de cima, com a entrada e a calçada" decoding="async">
+      <img class="foto-rua" src="assets/a15.webp" width="800" height="600" loading="lazy" alt="A CLILAB vista de cima, com a entrada e a calçada" decoding="async">
       <div class="mapa"><p>Praça Adalberto Ribeiro Sampaio, 254, Centro, Ruy Barbosa, BA</p><iframe title="Mapa: CLILAB, Praça Adalberto Ribeiro Sampaio, 254, Ruy Barbosa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pra%C3%A7a+Adalberto+Ribeiro+Sampaio,+254,+Centro,+Ruy+Barbosa+-+BA&z=17&output=embed"></iframe></div>
     </div>
   </div>
@@ -645,8 +660,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 })();
 </script>
 <style>
-@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:400 800;font-display:swap;src:url(assets/a15.woff2) format('woff2')}
-@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/a16.woff2) format('woff2')}
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:400 800;font-display:swap;src:url(assets/a16.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/a17.woff2) format('woff2')}
 
 </style>
 <noscript><style>.rv,.rev,.reveal,[data-rv]{opacity:1!important;transform:none!important}</style></noscript>
